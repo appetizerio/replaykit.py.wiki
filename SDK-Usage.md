@@ -25,14 +25,17 @@ This SDK is a python wrapper of [appetizer-toolkit](https://github.com/appetizer
   device_list = device_commands.list()
   print(device_list)
   ```
+
 - take screen shot
   ```python
   device_commands.take_screenshot(path_to_save_file, serial_number_of_device)
   ```
+
 - run shell commands(take install apk as an example)
   ```python
   device_commands.control(list_of_devices_serial_number, 'install', path_to_apk_file)
   ```
+
 - Device mirroring(synchronize the touchscreen input events from one device (master) to many (slaves), in real-time)
   ```python
   device_commands.mirror(master_device_serial_number, list_of_slave_deivces_serial_number)
