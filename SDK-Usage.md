@@ -60,18 +60,18 @@ This SDK is a python wrapper of [appetizer-toolkit](https://github.com/appetizer
   ```
 
 - show trace information
-```python
+  ```python
   print(trace_commands.get_info(path_to_trace_file))
-```
+  ```
 
 ### Run the plan
 
-```python
+  ```python
 from appetizer-toolkit-py import PlanCommands, Appeitizer
 appetizer = Appetizer()
 plan_commands = PlanCommands(appetizer)
 plan_commands.run(path_to_plan_file, path_to_result_folder, list_of_devices_serial_number)
-```
+  ```
 
 
 
@@ -94,11 +94,11 @@ plan_commands.run(path_to_plan_file, path_to_result_folder, list_of_devices_seri
   ```
 
 - show adb server information
-```python
+  ```python
   print(adb_commands.check_server())
-```
+  ```
 
 - detect the path to adb binary
-```python
+  ```python
   print(adb_commands.detect_adb())
-```
+  ```
