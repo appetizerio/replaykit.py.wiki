@@ -15,7 +15,7 @@ pip install appetizer
 All SDK methods are documented with docstrings. Make sure to refer to docstring for detailed description of the functionality, parameter types, and return values. An `Appetizer` object is used to request all appetizer services. Initialize the `Appetizer` object to find `appetizer-toolkit` like this:
 ```python
 from appetizer import Appetizer
-appetizer = Appetizer(toolkit='path/to/the/toolkit/executable`) # e.g., './appetizer-toolkit/appetizer-linux-x64'
+appetizer = Appetizer(toolkit='path/to/the/toolkit/executable') # e.g., './appetizer-toolkit/appetizer-linux-x64'
 ```
 
 ### Device Control
