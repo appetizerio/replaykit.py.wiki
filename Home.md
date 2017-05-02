@@ -26,11 +26,11 @@ print (appetizer.devices.list())
 # take a screen shot from one device
 appetizer.devices.take_screenshot("path/to/save/jpg/file", "serial_number")
 # install an APK file to multiple devices
-appetizer.devices.control(["serialno1", "serialno2"], 'install', 'path/to/APK/file')
+appetizer.devices.control(["serialno1", "serialno2"], 'install', ['path/to/APK/file'])
 # launch an app
-appetizer.devices.control(["serialno1", "serialno2"], 'launch_pkg', 'com.example.app')
+appetizer.devices.control(["serialno1", "serialno2"], 'launch_pkg', ['com.example.app'])
 # execute a shell command and get the result
-print(appetizer.devices.control(["serialno1", "serialno2"], 'shell', 'ls | grep system')
+print(appetizer.devices.control(["serialno1", "serialno2"], 'shell', ['ls | grep system'])
 # Device mirroring: synchronize the touchscreen input events from one device (master) to many (slaves), in real-time
 task = appetizer.devices.mirror("master_serialno", ["slave_serialno1", "slave_serialno2"])
 # the task object returned represents the running mirror task
