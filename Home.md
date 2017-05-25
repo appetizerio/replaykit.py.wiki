@@ -15,7 +15,7 @@ pip install appetizer
 All SDK methods are documented with docstrings. Make sure to refer to docstring for detailed description of the functionality, parameter types, and return values. An `Appetizer` object is used to request all appetizer services. Initialize the `Appetizer` object to find `replaykit` like this:
 ```python
 from appetizer import Appetizer
-appetizer = Appetizer(toolkit='path/to/the/replaykit/executable') # e.g., './replaykit/appetizer-linux-x64' for linux, or '/replaykit/appetizer.exe' for windows
+appetizer = Appetizer(toolkit='path/to/the/replaykit/executable') # e.g., './replaykit/linux/appetizer' for linux, or './replaykit/win32/appetizer.exe' for windows
 ```
 
 ### Device Control
