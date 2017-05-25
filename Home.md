@@ -1,8 +1,8 @@
 # replaykit.py
-Appetizer replaykit is a command-line tool for recording and replaying Android touchscreen events for test automation, debugging, etc. `replaykit.py` is its Python SDK. Both projects are cross-platform, available for Windows 7+, MacOS Mavericks+ and Linux x64.
+Appetizer replaykit is a command-line tool for recording and replaying Android touchscreen events for test automation, debugging, etc. `replaykit.py` is its Python SDK. Both projects are cross-platform, available for Windows 7+, MacOS Mavericks+ and Linux x64. `replaykit.py` supports Python 2.7 and 3.3 to 3.6.
 
 ## pre-requisite
-- Download [appetizer-toolkit](https://github.com/appetizerio/replaykit).
+- Download [replaykit](https://github.com/appetizerio/replaykit).
 - Install adb from Android SDK; make sure `adb` is in your `PATH`.
 - Enable ADB debugging on the device and connect your android devices via USB with your PC. Type `adb devices` to make sure devices are ready. If you are using XiaoMi devices, please also enable `ADB debugging (security)` feature.
 
