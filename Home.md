@@ -12,14 +12,14 @@ pip install appetizer
 ```
 
 ## Usage
-All SDK methods are documented with docstrings. Make sure to refer to docstring for detailed description of the functionality, parameter types, and return values. An `Appetizer` object is used to request all appetizer services. Initialize the `Appetizer` object to find `appetizer-toolkit` like this:
+All SDK methods are documented with docstrings. Make sure to refer to docstring for detailed description of the functionality, parameter types, and return values. An `Appetizer` object is used to request all appetizer services. Initialize the `Appetizer` object to find `replaykit` like this:
 ```python
 from appetizer import Appetizer
-appetizer = Appetizer(toolkit='path/to/the/toolkit/executable') # e.g., './appetizer-toolkit/appetizer-linux-x64' for linux, or '/appetizer-toolkit/appetizer-toolkit-win.exe' for windows
+appetizer = Appetizer(toolkit='path/to/the/replaykit/executable') # e.g., './replaykit/appetizer-linux-x64' for linux, or '/replaykit/appetizer.exe' for windows
 ```
 
 ### Device Control
-Appetizer allows users to perform a same command on multiple devices, like a parallel adb.
+Replaykit can perform a same command on multiple devices, like a parallel adb.
 ```python
 # list all devices connected to the development machine
 print (appetizer.devices.list())
