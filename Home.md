@@ -1,10 +1,10 @@
-# appetizer-toolkit-py
-Appetizer toolkit Python SDK is a python wrapper for using [appetizer-toolkit](https://github.com/appetizerio/appetizer-toolkit). `appetizer-toolkit` can run on Windows 7+, MacOS Mavericks+ and Linux x64. The Python SDK is also cross-platform.
+# replaykit.py
+Appetizer replaykit is a command-line tool for recording and replaying Android touchscreen events for test automation, debugging, etc. `replaykit.py` is its Python SDK. Both projects are cross-platform, available for Windows 7+, MacOS Mavericks+ and Linux x64.
 
 ## pre-requisite
-- Download [appetizer-toolkit](https://github.com/appetizerio/appetizer-toolkit).
+- Download [appetizer-toolkit](https://github.com/appetizerio/replaykit).
 - Install adb from Android SDK; make sure `adb` is in your `PATH`.
-- Enable ADB debugging on the device and connect your android devices via USB with your PC. Type `adb devices` to make sure devices are ready.
+- Enable ADB debugging on the device and connect your android devices via USB with your PC. Type `adb devices` to make sure devices are ready. If you are using XiaoMi devices, please also enable `ADB debugging (security)` feature.
 
 ## Installation
 ```
